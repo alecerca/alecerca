@@ -1,4 +1,4 @@
-# Alejandro Cerca
+# Alejandro Guerrero
 
 Software developer focused on building practical products and developer tools — from desktop apps to web platforms and automation utilities.
 
@@ -26,11 +26,11 @@ Software developer focused on building practical products and developer tools �
 ## Private Work
 
 - **QA Personal Pay** — QA/testing project built with TypeScript.
-- **SalseoGame** — Multiplayer/social game project built with TypeScript.
-- **Impostor-Game** — Game project built with TypeScript.
-- **LFM App** — Mobile application built with Kotlin.
-- **MegaUCI** — Java utility for counting/calculating data usage.
-- **Citas en React** — Appointment management app built with React.
+- **SalseoGame** — Multiplayer/social game project built with TypeScript. - In Production (PlayStore)
+- **Impostor-Game** — Game project built with TypeScript. - In Production (PlayStore)
+- **LFM App** — Mobile application built with Kotlin. - In Development
+- **MegaUCI** — Java utility for counting/calculating data usage. - Final School Project 
+- **Citas en React** — Appointment management app built with React. - Final School Project
 
 ## Tech Stack
 
